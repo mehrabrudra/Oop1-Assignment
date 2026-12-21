@@ -1,0 +1,75 @@
+========================================
+Customer Name : meme
+Staff PIN     : ee
+Order Type    : Dine-In
+Food Items    : Pasta
+Table No      : Table 2
+Special Note  : eee
+========================================
+========================================
+Customer Name : rudra
+Staff PIN     : 77
+Order Type    : Takeaway
+Food Items    : Burger
+Table No      : VIP Table
+Special Note  : no note
+
+
+========================================
+========================================
+Customer Name : raya
+Staff PIN     : 1234
+Order Type    : Dine-In
+Food Items    : Cold Drinks
+Table No      : VIP Table
+Special Note  : no note
+========================================
+========================================
+Customer Name : susmita
+Staff PIN     : 000
+Order Type    : Dine-In
+Food Items    : Pasta
+Table No      : Table 2
+Special Note  : no note
+
+========================================
+========================================
+Customer Name : omar 
+Staff PIN     : sss
+Order Type    : Dine-In
+Food Items    : Burger
+Table No      : Table 1
+Special Note  : omar
+========================================
+========================================
+Customer Name : omar 
+Staff PIN     : sss
+Order Type    : Dine-In
+Food Items    : Cold Drinks
+Table No      : Table 1
+Special Note  : omar
+========================================
+========================================
+Customer Name : nknk
+Staff PIN     : m m 
+Order Type    : Dine-In
+Food Items    : Burger
+Table No      : Table 1
+Special Note  : m m 
+========================================
+========================================
+Customer Name : mehrab
+Staff PIN     : sss
+Order Type    : Dine-In
+Food Items    : Burger
+Table No      : Table 2
+Special Note  : sna
+========================================
+========================================
+Customer Name : Nihal
+Staff PIN     : 4567
+Order Type    : Dine-In
+Food Items    : Burger
+Table No      : Table 2
+Special Note  : ghj
+========================================
